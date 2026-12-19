@@ -13,31 +13,31 @@
 # ************************************************************
 
 # API ID: Number from my.telegram.org.
-API_ID = ''
+API_ID = '31781140'
 
 # API hash: Secret key from my.telegram.org.
-API_HASH = ''
+API_HASH = '02d53e85f7401af834137ad83d31203c'
 
 # Bot token: Token from @BotFather. A wrong one stops the bot.
-BOT_TOKEN = ''
+BOT_TOKEN = '9104045732:AAGPisPmUKwu6DgfyKzfDIjBFJjXIL1Pq6k'
 
 # Admin IDs: Users with admin commands. Separate several with spaces.
 # Example: 123456789 987654321
-ADMINS = ''
+ADMINS = '8901695409'
 
 # Log channel: All logs come here: new users and groups, /request, index
 # requests and missing files. Bot must be admin.
 # Example: -1001234567890
-LOG_CHANNEL = ''
+LOG_CHANNEL = '-1005713529495'
 
 # File channels: Files posted here are saved to the database. Bot must
 # be admin.
 # Example: -1001234567890
-FILE_CHANNELS = ''
+FILE_CHANNELS = '-1005738086409'
 
 # Databases: One MongoDB URL, or several separated with spaces.
-DATABASE_URIS = ''   # users, groups, settings, filters, premium
-FILE_DB_URIS = ''    # indexed files
+DATABASE_URIS = 'mongodb+srv://chaatgpt4444_db_user:<siva2008>@cluster0.mwt2ree.mongodb.net/'   # users, groups, settings, filters, premium
+FILE_DB_URIS = 'mongodb+srv://chaatgpt4444_db_user:<siva2008>@cluster0.mwt2ree.mongodb.net/'    # indexed files
 
 
 # ************************************************************
